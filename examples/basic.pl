@@ -21,7 +21,7 @@ my $booster = train(data => $train_data, number_of_rounds => 10, params => {
         silent => 1
     });
 
-# For binay classification predictions are probability confidence scores in [0, 1]
+# For binary classification predictions are probability confidence scores in [0, 1]
 #  indicating that the label is positive (1 in the first column of agaricus.txt.test)
 my $predictions = $booster->predict(data => $test_data);
 
