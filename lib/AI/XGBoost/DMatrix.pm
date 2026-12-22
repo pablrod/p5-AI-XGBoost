@@ -36,7 +36,7 @@ has handle => (
 
 =head2 From
 
-Construct a DMatrix from diferent sources. Based on parameters
+Construct a DMatrix from different sources. Based on parameters
 dispatch to the correct From* method
 
 Refer to From* to see what can be done.
